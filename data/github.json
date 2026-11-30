@@ -1,8 +1,8 @@
 {
   "source": "GitHub REST v3 and GraphQL v4",
-  "retrieved_at": "2026-11-29T06:43:02.082354+06:00",
+  "retrieved_at": "2026-11-30T07:28:51.959225+06:00",
   "start": "2025-10-25",
-  "end": "2026-11-29",
+  "end": "2026-11-30",
   "user": {
     "login": "sabekunnaher-17",
     "name": "Sabekunnaher Antora",
@@ -75,7 +75,7 @@
       "languages": {
         "Python": 33859
       },
-      "head": "b3076d9ecad9a6cef7d0731c2463a3f31b377cbc"
+      "head": "cdf82774a6bc2c3e26d8e0914d5773aa81432a22"
     },
     {
       "name": "sabekunnaher-17.github.io",
@@ -1811,7 +1811,7 @@
     },
     {
       "startedAt": "2026-10-24T18:00:00Z",
-      "endedAt": "2026-11-29T17:59:59Z",
+      "endedAt": "2026-11-30T17:59:59Z",
       "totalCommitContributions": 17,
       "totalIssueContributions": 0,
       "totalPullRequestContributions": 11,
@@ -1993,6 +1993,10 @@
             "contributionDays": [
               {
                 "date": "2026-11-29",
+                "contributionCount": 0
+              },
+              {
+                "date": "2026-11-30",
                 "contributionCount": 0
               }
             ]
