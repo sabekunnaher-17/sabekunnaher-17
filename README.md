@@ -126,9 +126,9 @@ Coursework includes algorithms, databases, object-oriented programming, software
 <!-- snapshot:start -->
 Public repositories: **8** · Followers: **0** · Following: **0**
 
-Contribution period: **2025-10-25 → 2026-12-02**, inclusive. **475 contributions** across **370 active days**.
+Contribution period: **2025-10-25 → 2026-12-04**, inclusive. **476 contributions** across **371 active days**.
 
-Commits: **453** · Pull requests: **12** · Issues: **0** · Reviews: **0** · Repository contributions: **8**.
+Commits: **454** · Pull requests: **12** · Issues: **0** · Reviews: **0** · Repository contributions: **8**.
 <!-- snapshot:end -->
 
 Source: GitHub REST and GraphQL APIs. Calendar dates are retained as returned by GitHub; query boundaries use Asia/Dhaka (+06:00). The current day is partial. Contribution categories follow GitHub eligibility rules and may not sum to the calendar total. Organization work is featured separately from personally owned repository metrics.
